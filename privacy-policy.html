@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية | Privacy Policy — HVAC AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1a4fad;
+    --blue-light: #2563d4;
+    --blue-dark: #0f2f6b;
+    --accent: #00c6fb;
+    --bg: #f4f7fb;
+    --white: #ffffff;
+    --text: #1a2340;
+    --muted: #5a6a8a;
+    --border: #d0daf0;
+    --radius: 16px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+  }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 60%, var(--blue-light) 100%);
+    color: white;
+    padding: 48px 24px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; left: -60px;
+    width: 220px; height: 220px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  header::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; right: -40px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(0,198,251,0.08);
+  }
+  .logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 6px;
+  }
+  .logo span { color: var(--accent); }
+  .tagline {
+    font-size: 0.95rem;
+    opacity: 0.75;
+    font-weight: 400;
+  }
+  .lang-badge {
+    display: inline-block;
+    margin-top: 16px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 4px 16px;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+  }
+
+  /* LANG TOGGLE */
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 24px 0;
+  }
+  .lang-btn {
+    padding: 8px 24px;
+    border-radius: 30px;
+    border: 2px solid var(--blue);
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+    color: var(--blue);
+  }
+  .lang-btn.active {
+    background: var(--blue);
+    color: white;
+  }
+
+  /* CONTENT */
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+  }
+
+  .last-updated {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-bottom: 28px;
+  }
+
+  .section {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 24px 22px;
+    margin-bottom: 16px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(26,79,173,0.05);
+  }
+
+  .section-icon {
+    font-size: 1.5rem;
+    margin-left: 10px;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+
+  p {
+    font-size: 0.93rem;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    padding-right: 20px;
+    margin-top: 8px;
+  }
+  ul li {
+    font-size: 0.92rem;
+    color: var(--text);
+    margin-bottom: 7px;
+    list-style: none;
+    padding-right: 8px;
+    position: relative;
+  }
+  ul li::before {
+    content: '•';
+    color: var(--accent);
+    font-size: 1.2rem;
+    position: absolute;
+    right: -6px;
+    top: -2px;
+  }
+
+  .contact-box {
+    background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+    color: white;
+    border-radius: var(--radius);
+    padding: 24px 22px;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  .contact-box h2 { color: white; justify-content: center; }
+  .contact-box p { color: rgba(255,255,255,0.85); }
+  .contact-box a {
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* LTR section for English */
+  .en-section {
+    direction: ltr;
+    text-align: left;
+    font-family: 'IBM Plex Sans', sans-serif;
+  }
+  .en-section h2 {
+    flex-direction: row;
+  }
+  .en-section ul {
+    padding-left: 20px;
+    padding-right: 0;
+  }
+  .en-section ul li {
+    padding-left: 8px;
+    padding-right: 0;
+  }
+  .en-section ul li::before {
+    left: -6px;
+    right: auto;
+  }
+
+  /* DIVIDER */
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px 0 24px;
+  }
+  .divider-line { flex: 1; height: 1px; background: var(--border); }
+  .divider-text {
+    font-size: 0.8rem;
+    color: var(--muted);
+    white-space: nowrap;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  /* Hidden sections */
+  .ar-content, .en-content { display: block; }
+  body.show-ar .en-content { display: none; }
+  body.show-en .ar-content { display: none; }
+  body.show-en { direction: ltr; }
+  body.show-en header { direction: ltr; }
+  body.show-en .lang-toggle { direction: ltr; }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body class="show-both">
+
+<header>
+  <div class="logo">❄️ HVAC <span>AI</span></div>
+  <div class="tagline">HVAC Diagnostic Assistant</div>
+  <div class="lang-badge">🌐 AR | EN</div>
+</header>
+
+<div class="lang-toggle">
+  <button class="lang-btn" onclick="setLang('ar')">العربية</button>
+  <button class="lang-btn" onclick="setLang('both')" style="background:var(--blue);color:white;">الكل</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+</div>
+
+<div class="container">
+
+  <p class="last-updated">آخر تحديث: يونيو ٢٠٢٥ — Last Updated: June 2025</p>
+
+  <!-- ===== ARABIC ===== -->
+  <div class="ar-content">
+
+    <div class="section">
+      <h2><span class="section-icon">📋</span> مقدمة</h2>
+      <p>مرحباً بك في تطبيق <strong>HVAC AI</strong> — مساعد تشخيص أعطال التكييف والتبريد الذكي. نحن نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية.</p>
+
+      <p>تُوضّح هذه السياسة أنواع البيانات التي نجمعها، وكيف نستخدمها، وكيف نحميها.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">📦</span> البيانات التي نجمعها</h2>
+      <ul>
+        <li><strong>بيانات الحساب:</strong> البريد الإلكتروني وكلمة المرور عند التسجيل</li>
+        <li><strong>محادثات التشخيص:</strong> الأسئلة والصور التي ترسلها للحصول على تشخيص الأعطال</li>
+        <li><strong>بيانات الاستخدام:</strong> عدد التشخيصات، نوع الأجهزة التي تُشخَّص، التقييمات</li>
+        <li><strong>رمز FCM:</strong> لإرسال إشعارات الدفع عند وجود تحديثات مهمة</li>
+        <li><strong>بيانات الجهاز:</strong> نوع الجهاز ولغته لتحسين تجربة الاستخدام</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">🎯</span> كيف نستخدم البيانات</h2>
+      <ul>
+        <li>تقديم تشخيصات دقيقة لأعطال أجهزة التكييف والتبريد</li>
+        <li>تحسين دقة الذكاء الاصطناعي وقاعدة بيانات الأعطال</li>
+        <li>إرسال إشعارات بالتحديثات الجديدة والميزات</li>
+        <li>إحصاءات مجهولة الهوية لتطوير التطبيق</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">🔒</span> حماية البيانات</h2>
+      <p>جميع البيانات مخزّنة على <strong>Firebase (Google Cloud)</strong> بأعلى معايير الأمان. نستخدم تشفير SSL لجميع الاتصالات.</p>
+      <p>لا نبيع بياناتك لأي طرف ثالث ولا نشاركها إلا عند الضرورة القانونية.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">🤖</span> الذكاء الاصطناعي</h2>
+      <p>يستخدم التطبيق نموذج <strong>Gemini</strong> من Google لتحليل الأعطال. المحادثات التي ترسلها قد تُعالَج بواسطة هذا النموذج وفق <a href="https://policies.google.com/privacy" target="_blank" style="color:var(--blue);">سياسة خصوصية Google</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">📸</span> الصور والوسائط</h2>
+      <p>الصور التي ترسلها لتشخيص الأعطال تُستخدم فقط لتحليل المشكلة التقنية ولا تُحفظ بشكل دائم على خوادمنا بعد انتهاء الجلسة.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">👤</span> حقوقك</h2>
+      <ul>
+        <li>طلب حذف حسابك وجميع بياناتك</li>
+        <li>الاطلاع على البيانات المحفوظة عنك</li>
+        <li>إيقاف الإشعارات في أي وقت من إعدادات التطبيق</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="section-icon">👶</span> الأطفال</h2>
+      <p>التطبيق مخصص للمحترفين والتقنيين البالغين. لا نجمع بيانات من الأشخاص دون سن ١٣ عاماً.</p>
+    </div>
+
+  </div><!-- end ar-content -->
+
+  <!-- DIVIDER -->
+  <div class="divider en-content ar-content">
+    <div class="divider-line"></div>
+    <div class="divider-text">— ENGLISH VERSION —</div>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ===== ENGLISH ===== -->
+  <div class="en-content en-section">
+
+    <div class="section en-section">
+      <h2><span class="section-icon">📋</span> Introduction</h2>
+      <p>Welcome to <strong>HVAC AI</strong> — an AI-powered HVAC fault diagnostic assistant. We respect your privacy and are committed to protecting your personal data.</p>
+      <p>This policy explains what data we collect, how we use it, and how we protect it.</p>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">📦</span> Data We Collect</h2>
+      <ul>
+        <li><strong>Account Data:</strong> Email address and password upon registration</li>
+        <li><strong>Diagnostic Conversations:</strong> Questions and images you send for fault diagnosis</li>
+        <li><strong>Usage Data:</strong> Number of diagnoses, device types diagnosed, ratings given</li>
+        <li><strong>FCM Token:</strong> Used to send push notifications for important updates</li>
+        <li><strong>Device Info:</strong> Device type and language to improve user experience</li>
+      </ul>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">🎯</span> How We Use Your Data</h2>
+      <ul>
+        <li>Provide accurate HVAC and refrigeration fault diagnostics</li>
+        <li>Improve AI accuracy and fault database quality</li>
+        <li>Send notifications about new updates and features</li>
+        <li>Generate anonymized statistics for app development</li>
+      </ul>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">🔒</span> Data Security</h2>
+      <p>All data is stored on <strong>Firebase (Google Cloud)</strong> with the highest security standards. We use SSL encryption for all communications.</p>
+      <p>We never sell your data to third parties and only share it when legally required.</p>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">🤖</span> Artificial Intelligence</h2>
+      <p>This app uses Google's <strong>Gemini</strong> model to analyze faults. Conversations you send may be processed by this model in accordance with <a href="https://policies.google.com/privacy" target="_blank" style="color:var(--blue);">Google's Privacy Policy</a>.</p>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">📸</span> Images & Media</h2>
+      <p>Images you send for fault diagnosis are used solely for technical analysis and are not permanently stored on our servers after the session ends.</p>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">👤</span> Your Rights</h2>
+      <ul>
+        <li>Request deletion of your account and all associated data</li>
+        <li>Access the data we have stored about you</li>
+        <li>Disable notifications at any time from app settings</li>
+      </ul>
+    </div>
+
+    <div class="section en-section">
+      <h2><span class="section-icon">👶</span> Children</h2>
+      <p>This app is intended for adult professionals and technicians. We do not knowingly collect data from persons under the age of 13.</p>
+    </div>
+
+  </div><!-- end en-content -->
+
+  <!-- CONTACT -->
+  <div class="contact-box">
+    <h2><span class="section-icon">✉️</span> تواصل معنا | Contact Us</h2>
+    <p>لأي استفسار حول سياسة الخصوصية — For any privacy-related inquiries:</p>
+    <p style="margin-top:10px;"><a href="mailto:alnurs50@gmail.com">alnurs50@gmail.com</a></p>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 HVAC AI. All rights reserved.
+</footer>
+
+<script>
+function setLang(lang) {
+  const btns = document.querySelectorAll('.lang-btn');
+  btns.forEach(b => b.classList.remove('active'));
+
+  if (lang === 'ar') {
+    document.body.className = 'show-ar';
+    document.documentElement.dir = 'rtl';
+    document.documentElement.lang = 'ar';
+    btns[0].classList.add('active');
+  } else if (lang === 'en') {
+    document.body.className = 'show-en';
+    document.documentElement.dir = 'ltr';
+    document.documentElement.lang = 'en';
+    btns[2].classList.add('active');
+  } else {
+    document.body.className = 'show-both';
+    document.documentElement.dir = 'rtl';
+    document.documentElement.lang = 'ar';
+    btns[1].classList.add('active');
+  }
+}
+
+// hide/show logic
+const style = document.createElement('style');
+document.head.appendChild(style);
+
+function applyVisibility() {
+  const isAr = document.body.classList.contains('show-ar');
+  const isEn = document.body.classList.contains('show-en');
+  document.querySelectorAll('.ar-content').forEach(el => {
+    el.style.display = isEn ? 'none' : 'block';
+  });
+  document.querySelectorAll('.en-content').forEach(el => {
+    el.style.display = isAr ? 'none' : 'block';
+  });
+}
+
+const observer = new MutationObserver(applyVisibility);
+observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+applyVisibility();
+
+// default: show both
+btns_init();
+function btns_init() {
+  document.querySelectorAll('.lang-btn')[1].classList.add('active');
+}
+</script>
+</body>
+</html>
